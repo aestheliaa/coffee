@@ -1,0 +1,68 @@
+/* Language Switcher Styles */
+.language-switcher {
+  position: fixed;
+  bottom: 30px;
+  right: 30px;
+  z-index: 9999;
+  background: rgba(196, 155, 99, 0.95);
+  padding: 10px 15px;
+  border-radius: 30px;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.4);
+  display: flex;
+  align-items: center;
+  gap: 5px;
+}
+
+.language-switcher::before {
+  content: "\f0ac";
+  font-family: "Font Awesome 6 Free";
+  font-weight: 900;
+  font-size: 18px;
+  margin-right: 5px;
+  color: white;
+}
+
+.lang-btn {
+  background: transparent;
+  border: 1px solid rgba(255,255,255,0.3);
+  color: #fff;
+  padding: 6px 16px;
+  margin: 0;
+  border-radius: 20px;
+  cursor: pointer;
+  font-size: 13px;
+  font-weight: 600;
+  transition: all 0.3s ease;
+  text-transform: uppercase;
+}
+
+.lang-btn:hover {
+  background: rgba(255,255,255,0.2);
+  border-color: #fff;
+  transform: translateY(-2px);
+}
+
+.lang-btn.active {
+  background: #fff;
+  color: #c49b63;
+  border-color: #fff;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.2);
+}
+
+@media (max-width: 768px) {
+  .language-switcher {
+    bottom: 20px;
+    right: 20px;
+    padding: 8px 12px;
+  }
+  
+  .language-switcher::before {
+    font-size: 16px;
+    margin-right: 3px;
+  }
+  
+  .lang-btn {
+    padding: 5px 12px;
+    font-size: 11px;
+  }
+}

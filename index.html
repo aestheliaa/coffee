@@ -1,0 +1,483 @@
+<!DOCTYPE html>
+<html lang="id">
+  <head>
+    <title>Djav Coffee Pemalang</title>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+    
+    <link href="https://fonts.googleapis.com/css?family=Poppins:300,400,500,600,700" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css?family=Josefin+Sans:400,700" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css?family=Great+Vibes" rel="stylesheet">
+
+    <link rel="stylesheet" href="css/open-iconic-bootstrap.min.css">
+    <link rel="stylesheet" href="css/animate.css">
+    
+    <link rel="stylesheet" href="css/owl.carousel.min.css">
+    <link rel="stylesheet" href="css/owl.theme.default.min.css">
+    <link rel="stylesheet" href="css/magnific-popup.css">
+
+    <link rel="stylesheet" href="css/aos.css">
+
+    <link rel="stylesheet" href="css/ionicons.min.css">
+
+    <link rel="stylesheet" href="css/bootstrap-datepicker.css">
+    <link rel="stylesheet" href="css/jquery.timepicker.css">
+
+    
+    <link rel="stylesheet" href="css/flaticon.css">
+    <link rel="stylesheet" href="css/icomoon.css">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link rel="stylesheet" href="css/language.css">
+    <style>
+        .block-20 {
+            display: block;
+            width: 100%;
+            height: 270px;
+            background-size: cover;
+            background-position: center;
+        }
+        #recent-blog-posts .col-md-4 {
+            display: flex !important;
+            margin-bottom: 30px;
+        }
+        #recent-blog-posts .blog-entry {
+            display: flex !important;
+            flex-direction: column;
+            width: 100%;
+            background: #fff;
+            box-shadow: 0 0 20px rgba(0,0,0,0.1);
+        }
+    </style>
+  </head>
+  <body>
+    <div class="language-switcher">
+      <button class="lang-btn active" data-lang-btn="id" onclick="changeLanguage('id')">ID</button>
+      <button class="lang-btn" data-lang-btn="en" onclick="changeLanguage('en')">EN</button>
+    </div>
+
+  	<nav class="navbar navbar-expand-lg navbar-dark ftco_navbar bg-dark ftco-navbar-light" id="ftco-navbar">
+	    <div class="container">
+	      <a class="navbar-brand" href="index.html">Djav<small>Coffee</small></a>
+	      <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#ftco-nav" aria-controls="ftco-nav" aria-expanded="false" aria-label="Toggle navigation">
+	        <span class="oi oi-menu"></span> Menu
+	      </button>
+	      <div class="collapse navbar-collapse" id="ftco-nav">
+	        <ul class="navbar-nav ml-auto">
+	          <li class="nav-item active"><a href="index.html" class="nav-link" data-lang="home">Beranda</a></li>
+	          <li class="nav-item"><a href="blog.html" class="nav-link" data-lang="blog">Blog</a></li>
+	          <li class="nav-item"><a href="about.html" class="nav-link" data-lang="about">Tentang</a></li>
+	          <li class="nav-item"><a href="shop.html" class="nav-link" data-lang="shop">Toko</a></li>
+	          <li class="nav-item"><a href="contact.html" class="nav-link" data-lang="contact">Kontak</a></li>
+	          <li class="nav-item cart"><a href="cart.html" class="nav-link"><span class="icon icon-shopping_cart"></span><span class="bag d-flex justify-content-center align-items-center"><small>0</small></span></a></li>
+	        </ul>
+	      </div>
+		  </div>
+	  </nav>
+    <!-- END nav -->
+
+    <section class="home-slider owl-carousel">
+      <div class="slider-item" style="background-image: url(images/bijikopi.jpg);">
+      	<div class="overlay"></div>
+        <div class="container">
+          <div class="row slider-text justify-content-center align-items-center" data-scrollax-parent="true">
+
+            <div class="col-md-8 col-sm-12 text-center ftco-animate">
+            	<span class="subheading" data-lang="welcome">Selamat Datang</span>
+              <h1 class="mb-4" data-lang="slider1Title">Pengalaman Kopi Terbaik</h1>
+              <p class="mb-4 mb-md-5" data-lang="slider1Desc">Biji kopi pilihan dari lereng Gunung Slamet, menghadirkan cita rasa dengan aroma autentik.</p>
+              <p><a href="#" class="btn btn-primary p-3 px-xl-4 py-xl-3" data-lang="orderNow">Pesan Sekarang</a> <a href="#" class="btn btn-white btn-outline-white p-3 px-xl-4 py-xl-3" data-lang="viewMenu">Lihat Menu</a></p>
+            </div>
+
+          </div>
+        </div>
+      </div>
+
+      <div class="slider-item" style="background-image: url(images/bubukkopi.jpg);">
+      	<div class="overlay"></div>
+        <div class="container">
+          <div class="row slider-text justify-content-center align-items-center" data-scrollax-parent="true">
+
+            <div class="col-md-8 col-sm-12 text-center ftco-animate">
+            	<span class="subheading" data-lang="welcome">Selamat Datang</span>
+              <h1 class="mb-4" data-lang="slider2Title">Rasa Luar Biasa &amp; Tempat Indah</h1>
+              <p class="mb-4 mb-md-5" data-lang="slider2Desc">Biji kopi pilihan dari lereng Gunung Slamet, menghadirkan cita rasa dengan aroma autentik.</p>
+              <p><a href="#" class="btn btn-primary p-3 px-xl-4 py-xl-3" data-lang="orderNow">Pesan Sekarang</a> <a href="#" class="btn btn-white btn-outline-white p-3 px-xl-4 py-xl-3" data-lang="viewMenu">Lihat Menu</a></p>
+            </div>
+
+          </div>
+        </div>
+      </div>
+
+      <div class="slider-item" style="background-image: url(images/beanskopi.jpg);">
+      	<div class="overlay"></div>
+        <div class="container">
+          <div class="row slider-text justify-content-center align-items-center" data-scrollax-parent="true">
+
+            <div class="col-md-8 col-sm-12 text-center ftco-animate">
+            	<span class="subheading" data-lang="welcome">Selamat Datang</span>
+              <h1 class="mb-4" data-lang="slider3Title">Kopi Hangat Siap Disajikan</h1>
+              <p class="mb-4 mb-md-5" data-lang="slider3Desc">Biji kopi pilihan dari lereng Gunung Slamet, menghadirkan cita rasa dengan aroma autentik.</p>
+              <p><a href="#" class="btn btn-primary p-3 px-xl-4 py-xl-3" data-lang="orderNow">Pesan Sekarang</a> <a href="#" class="btn btn-white btn-outline-white p-3 px-xl-4 py-xl-3" data-lang="viewMenu">Lihat Menu</a></p>
+            </div>
+
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="ftco-intro" style="margin-top: -200px;">
+    	<div class="container-wrap">
+    		<div class="wrap d-md-flex align-items-xl-end">
+	    		<div class="info">
+	    			<div class="row no-gutters">
+	    				<div class="col-md-4 d-flex ftco-animate">
+	    					<div class="icon"><span class="icon-phone"></span></div>
+	    					<div class="text">
+	    						<h3>+62 819-5701-2519</h3>
+	    						<p data-lang="introTelp">Hubungi kami untuk informasi lebih lanjut</p>
+	    					</div>
+	    				</div>
+	    				<div class="col-md-4 d-flex ftco-animate">
+	    					<div class="icon"><span class="icon-my_location"></span></div>
+	    					<div class="text">
+	    						<h3>Jurangmangu</h3>
+	    						<p data-lang="introAddress">Kec. Pulosari Kabupaten Pemalang Jawa Tengah Indonesia</p>
+	    					</div>
+	    				</div>
+	    				<div class="col-md-4 d-flex ftco-animate">
+	    					<div class="icon"><span class="icon-clock-o"></span></div>
+	    					<div class="text">
+	    						<h3 data-lang="introTime">Buka Setiap Hari</h3>
+	    						<p>08:00 - 23:00 WIB</p>
+	    					</div>
+	    				</div>
+	    			</div>
+	    		</div>
+	    		<div class="book p-4">
+	    			<h3 style="color:#fff;margin-bottom:15px;" data-lang="bookHeading">Belanja Sekarang</h3>
+	    			<p class="mb-4" style="color:rgba(255,255,255,0.8);" data-lang="bookText">Nikmati kopi panas dan es kopi dengan cita rasa khas dari Djav Coffee. Pesan online dan rasakan pengalaman yang berkesan!</p>
+	    			<p class="mb-2"><a href="shop.html" class="btn btn-white py-3 px-4" style="width:100%;display:block;text-align:center;" data-lang="bookShop">Lihat Produk</a></p>
+	    			<p class="mb-0"><a href="blog.html" class="btn btn-primary py-3 px-4" style="width:100%;display:block;text-align:center;" data-lang="bookBlog">Baca Artikel</a></p>
+	    		</div>
+    		</div>
+    	</div>
+    </section>
+
+    <section class="ftco-about d-md-flex">
+    	<div class="one-half img" style="background-image: url(images/beanskopi.jpg);"></div>
+    	<div class="one-half ftco-animate">
+    		<div class="overlap">
+	        <div class="heading-section ftco-animate ">
+	        	<span class="subheading">Discover</span>
+	          <h2 class="mb-4"data-lang="ourStory">Cerita Kami</h2>
+	        </div>
+	        <div>
+	  				<p data-lang="about_story_1">Djav Coffee dibangun dengan visi untuk menyajikan kopi berkualitas tinggi dan menghadirkan ruang yang nyaman bagi para penikmat kopi. Berakar di lereng Gunung Slamet, tepatnya di Desa Jurangmangu, kami tumbuh bersama alam dan para petani lokal yang menjaga kualitas sejak awal.</p>
+	  				<p data-lang="about_story_2">Dari ketinggian 1.200 mdpl, biji kopi terbaik dipanen dengan penuh perhatian, diproses secara alami, dan disangrai oleh tangan-tangan lokal yang memahami karakter setiap biji. Hasilnya adalah secangkir kopi dengan pahit yang elegan, aroma floral yang lembut, dan sentuhan manis alami yang meninggalkan kesan hangat di setiap tegukan.</p>
+	  			</div>
+  			</div>
+    	</div>
+    </section>
+
+    <section class="ftco-section ftco-services">
+    	<div class="container">
+    		<div class="row">
+          <div class="col-md-4 ftco-animate">
+            <div class="media d-block text-center block-6 services">
+              <div class="icon d-flex justify-content-center align-items-center mb-5">
+              	<span class="flaticon-choices"></span>
+              </div>
+              <div class="media-body">
+                <h3 class="heading" data-lang="servicesHeading1">Easy to Order</h3>
+                <p data-lang="servicesText1">Even the all-powerful Pointing has no control about the blind texts it is an almost unorthographic.</p>
+              </div>
+            </div>      
+          </div>
+          <div class="col-md-4 ftco-animate">
+            <div class="media d-block text-center block-6 services">
+              <div class="icon d-flex justify-content-center align-items-center mb-5">
+              	<span class="flaticon-delivery-truck"></span>
+              </div>
+              <div class="media-body">
+                <h3 class="heading" data-lang="servicesHeading2">Fastest Delivery</h3>
+                <p data-lang="servicesText2">Even the all-powerful Pointing has no control about the blind texts it is an almost unorthographic.</p>
+              </div>
+            </div>      
+          </div>
+          <div class="col-md-4 ftco-animate">
+            <div class="media d-block text-center block-6 services">
+              <div class="icon d-flex justify-content-center align-items-center mb-5">
+              	<span class="flaticon-coffee-bean"></span></div>
+              <div class="media-body">
+                <h3 class="heading" data-lang="servicesHeading3" >Quality Coffee</h3>
+                <p data-lang="servicesText3">Even the all-powerful Pointing has no control about the blind texts it is an almost unorthographic.</p>
+              </div>
+            </div>    
+          </div>
+        </div>
+    	</div>
+    </section>
+
+    <section class="ftco-section">
+    	<div class="container">
+    		<div class="row align-items-center">
+    			<div class="col-md-6 pr-md-5">
+    				<div class="heading-section text-md-right ftco-animate">
+	          	<span class="subheading">Discover</span>
+	            <h2 class="mb-4" data-lang="storyHeading">Biji Kopi</h2>
+	            <p class="mb-4" data-lang="storyText">Biji kopi dari lereng Gunung Slamet yang subur. Arabika: lembut dengan keasaman seimbang. Robusta: kuat, pahit khas, body tebal. Arabica Liberty: aroma floral lembut dengan sentuhan manis alami.</p>
+	          </div>
+    			</div>
+    			<div class="col-md-6">
+            <div class="row">
+                <div class="col-md-6 d-flex flex-column justify-content-between">
+                    <div class="menu-entry">
+                        <a href="#" class="img" style="background-image: url(images/photo_2026-01-16_08-12-12.jpg); height:200px;"></a>
+                    </div>
+                    <div class="menu-entry">
+                        <a href="#" class="img" style="background-image: url(images/photo_2026-01-16_08-16-51.jpg); height:200px;"></a>
+                    </div>
+                </div>
+                <div class="col-md-6 d-flex align-items-center">
+                    <div class="menu-entry w-100">
+                        <a href="#" class="img" style="background-image: url(images/photo_2026-01-16_08-12-42.jpg); height:200px;"></a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    		</div>
+    	</div>
+    </section>
+
+    <section class="ftco-counter ftco-bg-dark img" id="section-counter" style="background-image: url(images/bg_2.jpg);" data-stellar-background-ratio="0.5">
+			<div class="overlay"></div>
+      <div class="container">
+        <div class="row justify-content-center">
+        	<div class="col-md-10">
+        		<div class="row">
+		          <div class="col-md-6 col-lg-3 d-flex justify-content-center counter-wrap ftco-animate">
+		            <div class="block-18 text-center">
+		              <div class="text">
+		              	<div class="icon"><i class="fas fa-box"></i></div>
+		              	<strong class="number" id="counter-products" data-number="0">0</strong>
+		              	<span data-lang="counter_products">Total Produk</span>
+		              </div>
+		            </div>
+		          </div>
+		          <div class="col-md-6 col-lg-3 d-flex justify-content-center counter-wrap ftco-animate">
+		            <div class="block-18 text-center">
+		              <div class="text">
+		              	<div class="icon"><i class="fas fa-blog"></i></div>
+		              	<strong class="number" id="counter-posts" data-number="0">0</strong>
+		              	<span data-lang="counter_posts">Total Artikel</span>
+		              </div>
+		            </div>
+		          </div>
+		          <div class="col-md-6 col-lg-3 d-flex justify-content-center counter-wrap ftco-animate">
+		            <div class="block-18 text-center">
+		              <div class="text">
+		              	<div class="icon"><i class="fas fa-shopping-cart"></i></div>
+		              	<strong class="number" id="counter-orders" data-number="0">0</strong>
+		              	<span data-lang="counter_orders">Total Pesanan</span>
+		              </div>
+		            </div>
+		          </div>
+		          <div class="col-md-6 col-lg-3 d-flex justify-content-center counter-wrap ftco-animate">
+		            <div class="block-18 text-center">
+		              <div class="text">
+		              	<div class="icon"><i class="fas fa-dollar-sign"></i></div>
+		              	<strong class="number" id="counter-revenue" data-number="0">0</strong>
+		              	<span data-lang="counter_revenue">Total Pendapatan</span>
+		              </div>
+		            </div>
+		          </div>
+		        </div>
+		      </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="ftco-section">
+    	<div class="container">
+    		<div class="row justify-content-center mb-5 pb-3">
+          <div class="col-md-7 heading-section ftco-animate text-center">
+          	<span class="subheading">Discover</span>
+            <h2 class="mb-4" data-lang="ourProduct">Produk Pilihan</h2>
+            <p data-lang="ourProdText">Nikmati kopi asli dari Gunung slamet dengan rasa murni dan aroma alami.</p>
+          </div>
+        </div>
+        <div class="row" id="featured-products">
+        	<!-- Products will be loaded here -->
+        </div>
+    	</div>
+    </section>
+
+    <section class="ftco-gallery">
+    	<div class="container-wrap">
+    		<div class="row no-gutters">
+					<div class="col-md-3 ftco-animate">
+						<a href="#" class="gallery img d-flex align-items-center" style="background-image: url(images/gallery-1.jpg);">
+							<div class="icon mb-4 d-flex align-items-center justify-content-center">
+    						<span class="icon-search"></span>
+    					</div>
+						</a>
+					</div>
+					<div class="col-md-3 ftco-animate">
+						<a href="#" class="gallery img d-flex align-items-center" style="background-image: url(images/gallery-2.jpg);">
+							<div class="icon mb-4 d-flex align-items-center justify-content-center">
+    						<span class="icon-search"></span>
+    					</div>
+						</a>
+					</div>
+					<div class="col-md-3 ftco-animate">
+						<a href="#" class="gallery img d-flex align-items-center" style="background-image: url(images/gallery-3.jpg);">
+							<div class="icon mb-4 d-flex align-items-center justify-content-center">
+    						<span class="icon-search"></span>
+    					</div>
+						</a>
+					</div>
+					<div class="col-md-3 ftco-animate">
+						<a href="#" class="gallery img d-flex align-items-center" style="background-image: url(images/gallery-4.jpg);">
+							<div class="icon mb-4 d-flex align-items-center justify-content-center">
+    						<span class="icon-search"></span>
+    					</div>
+						</a>
+					</div>
+        </div>
+    	</div>
+    </section>
+
+
+    <section class="ftco-section img" id="ftco-testimony" style="background-image: url(images/bg_1.jpg);"  data-stellar-background-ratio="0.5">
+    	<div class="overlay"></div>
+	    <div class="container">
+	      <div class="row justify-content-center mb-5">
+	        <div class="col-md-7 heading-section text-center ftco-animate">
+	        	<span class="subheading">Testimony</span>
+	          <h2 class="mb-4" data-lang="testiHeading">Kata Pelanggan</h2>
+	          <p data-lang="testi">Jauh di balik lereng Gunung Slamet, di tengah alam yang tenang dan subur, biji kopi pilihan kami tumbuh, membawa aroma yang menenangkan dan cita rasa autentik di setiap tegukan.</p>
+	        </div>
+	      </div>
+	    </div>
+	    <div class="container-wrap">
+	      <div class="row d-flex no-gutters">
+	        <div class="col-lg align-self-sm-end ftco-animate">
+	          <div class="testimony">
+	             <blockquote>
+	                <p>&ldquo;"Rasanya pas banget, pahitnya halus tapi tetap terasa karakter kopinya. Es kopi susu mereka juga lembut dan creamy, bikin nagih."&rdquo;</p>
+	              </blockquote>
+	              <div class="author d-flex mt-4">
+	                <div class="image mr-3 align-self-center">
+	                  <img src="images/person_1.jpg" alt="">
+	                </div>
+	                <div class="name align-self-center">Panggih Imam <span class="position">Pemalang</span></div>
+	              </div>
+	          </div>
+	        </div>
+	        <div class="col-lg align-self-sm-end">
+	          <div class="testimony overlay">
+	             <blockquote>
+	                <p>&ldquo;"Arabika Gunung Slamet ini benar-benar beda, aromanya harum dan rasanya seimbang. Setiap teguk terasa fresh dan menenangkan."&rdquo;</p>
+	              </blockquote>
+	              <div class="author d-flex mt-4">
+	                <div class="image mr-3 align-self-center">
+	                  <img src="images/person_2.jpg" alt="">
+	                </div>
+	                <div class="name align-self-center">Riska Suhela<span class="position">Purwokerto</span></div>
+	              </div>
+	          </div>
+	        </div>
+	        <div class="col-lg align-self-sm-end ftco-animate">
+	          <div class="testimony">
+	             <blockquote>
+	                <p>&ldquo;"Saya suka kombinasi es kopi dan gula aren mereka. Manisnya alami, kopinya kuat tapi tetap smooth, cocok buat santai sore hari." &rdquo;</p>
+	              </blockquote>
+	              <div class="author d-flex mt-4">
+	                <div class="image mr-3 align-self-center">
+	                  <img src="images/person_3.jpg" alt="">
+	                </div>
+	                <div class="name align-self-center">Safira Azhari <span class="position">Bandung</span></div>
+	              </div>
+	          </div>
+	        </div>
+	        <div class="col-lg align-self-sm-end">
+	          <div class="testimony overlay">
+	             <blockquote>
+	                <p>&ldquo;"Kopi panasnya punya body yang tebal dan pahit elegan, tapi nggak bikin perut panas. Rasanya kaya dan kompleks, sesuai harapan saya."&rdquo;</p>
+	              </blockquote>
+	              <div class="author d-flex mt-4">
+	                <div class="image mr-3 align-self-center">
+	                  <img src="images/person_2.jpg" alt="">
+	                </div>
+	                <div class="name align-self-center">Izzeddien Pratama<span class="position">Bumiayu</span></div>
+	              </div>
+	          </div>
+	        </div>
+	        <div class="col-lg align-self-sm-end ftco-animate">
+	          <div class="testimony">
+	            <blockquote>
+	              <p>&ldquo;"Cappuccino nya creamy banget dengan aroma kopi yang autentik. Setiap cangkir terasa dibuat dengan perhatian, benar-benar pengalaman kopi yang berkesan." &rdquo;</p>
+	            </blockquote>
+	            <div class="author d-flex mt-4">
+	              <div class="image mr-3 align-self-center">
+	                <img src="images/person_3.jpg" alt="">
+	              </div>
+	              <div class="name align-self-center">Delia Anggraeni <span class="position">Jakarta</span></div>
+	            </div>
+	          </div>
+	        </div>
+	      </div>
+	    </div>
+	  </section>
+
+    <section class="ftco-section" style="background: #1a1a1a; padding: 80px 0;">
+      <div class="container">
+        <div class="row justify-content-center mb-5 pb-3">
+          <div class="col-md-7 heading-section ftco-animate text-center">
+            <span class="subheading" style="color: #c49b63;">Blog</span>
+            <h2 class="mb-4" style="color: white;" data-lang="artikelHeading">Artikel Terbaru</h2>
+            <p style="color: rgba(255,255,255,0.7);" data-lang="artikelText">Baca artikel menarik seputar kopi, tips brewing, dan cerita di balik setiap cangkir kopi yang kami sajikan.</p>
+          </div>
+        </div>
+        <div class="row" id="recent-blog-posts" style="display: flex; flex-wrap: wrap;">
+          <!-- Blog posts will be loaded here -->
+        </div>
+        <div class="row mt-4">
+          <div class="col-12 text-center">
+            <a href="blog.html" class="btn btn-primary px-4 py-3" data-lang="artikelView">Lihat Semua Artikel</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  <script>document.write(decodeURIComponent(escape(atob('ICAgIDxmb290ZXIgY2xhc3M9ImZ0Y28tZm9vdGVyIGZ0Y28tc2VjdGlvbiBpbWciPgogICAgCTxkaXYgY2xhc3M9Im92ZXJsYXkiPjwvZGl2PgogICAgICA8ZGl2IGNsYXNzPSJjb250YWluZXIiPgogICAgICAgIDxkaXYgY2xhc3M9InJvdyBtYi01Ij4KICAgICAgICAgIDxkaXYgY2xhc3M9ImNvbC1sZy0zIGNvbC1tZC02IG1iLTUgbWItbWQtNSI+CiAgICAgICAgICAgIDxkaXYgY2xhc3M9ImZ0Y28tZm9vdGVyLXdpZGdldCBtYi00Ij4KICAgICAgICAgICAgICA8aDIgY2xhc3M9ImZ0Y28taGVhZGluZy0yIiBkYXRhLWxhbmc9ImJyYW5kTmFtZSI+RGphdiBDb2ZmZWU8L2gyPgogICAgICAgICAgICAgIDxwIGRhdGEtbGFuZz0iYnJhbmREZXNjIj5LZWRhaSBrb3BpIHByZW1pdW0gZGVuZ2FuIGt1YWxpdGFzIHRlcmJhaWsuIEthbWkgbWVueWFqaWthbiBrb3BpIHBpbGloYW4gZGFyaSBiZXJiYWdhaSBkYWVyYWggZGkgSW5kb25lc2lhIGRlbmdhbiBjaXRhIHJhc2EgeWFuZyBpc3RpbWV3YS48L3A+CiAgICAgICAgICAgICAgPHVsIGNsYXNzPSJmdGNvLWZvb3Rlci1zb2NpYWwgbGlzdC11bnN0eWxlZCBmbG9hdC1tZC1sZWZ0IGZsb2F0LWxmdCBtdC01Ij4KICAgICAgICAgICAgICAgIDxsaSBjbGFzcz0iZnRjby1hbmltYXRlIj48YSBocmVmPSJodHRwczovL2dpdGh1Yi5jb20vYWVzdGhlbGlhYSIgdGFyZ2V0PSJfYmxhbmsiPjxzcGFuIGNsYXNzPSJpY29uLWdpdGh1YiI+PC9zcGFuPjwvYT48L2xpPgogICAgICAgICAgICAgICAgPGxpIGNsYXNzPSJmdGNvLWFuaW1hdGUiPjxhIGhyZWY9Imh0dHBzOi8vZmFjZWJvb2suY29tIiB0YXJnZXQ9Il9ibGFuayI+PHNwYW4gY2xhc3M9Imljb24tZmFjZWJvb2siPjwvc3Bhbj48L2E+PC9saT4KICAgICAgICAgICAgICAgIDxsaSBjbGFzcz0iZnRjby1hbmltYXRlIj48YSBocmVmPSJodHRwczovL2luc3RhZ3JhbS5jb20iIHRhcmdldD0iX2JsYW5rIj48c3BhbiBjbGFzcz0iaWNvbi1pbnN0YWdyYW0iPjwvc3Bhbj48L2E+PC9saT4KICAgICAgICAgICAgICA8L3VsPgogICAgICAgICAgICA8L2Rpdj4KICAgICAgICAgIDwvZGl2PgogICAgICAgICAgPGRpdiBjbGFzcz0iY29sLWxnLTMgY29sLW1kLTYgbWItNSBtYi1tZC01Ij4KICAgICAgICAgICAgIDxkaXYgY2xhc3M9ImZ0Y28tZm9vdGVyLXdpZGdldCBtYi00IG1sLW1kLTQiPgogICAgICAgICAgICAgIDxoMiBjbGFzcz0iZnRjby1oZWFkaW5nLTIiIGRhdGEtbGFuZz0ibWVudSI+TWVudTwvaDI+CiAgICAgICAgICAgICAgPHVsIGNsYXNzPSJsaXN0LXVuc3R5bGVkIj4KICAgICAgICAgICAgICAgIDxsaT48YSBocmVmPSJpbmRleC5odG1sIiBjbGFzcz0icHktMiBkLWJsb2NrIiBkYXRhLWxhbmc9ImhvbWUiPkJlcmFuZGE8L2E+PC9saT4KICAgICAgICAgICAgICAgIDxsaT48YSBocmVmPSJhYm91dC5odG1sIiBjbGFzcz0icHktMiBkLWJsb2NrIiBkYXRhLWxhbmc9ImFib3V0Ij5UZW50YW5nIEthbWk8L2E+PC9saT4KICAgICAgICAgICAgICAgIDxsaT48YSBocmVmPSJzaG9wLmh0bWwiIGNsYXNzPSJweS0yIGQtYmxvY2siIGRhdGEtbGFuZz0ic2hvcCI+VG9rbzwvYT48L2xpPgogICAgICAgICAgICAgICAgPGxpPjxhIGhyZWY9ImJsb2cuaHRtbCIgY2xhc3M9InB5LTIgZC1ibG9jayIgZGF0YS1sYW5nPSJibG9nIj5CbG9nPC9hPjwvbGk+CiAgICAgICAgICAgICAgICA8bGk+PGEgaHJlZj0iY29udGFjdC5odG1sIiBjbGFzcz0icHktMiBkLWJsb2NrIiBkYXRhLWxhbmc9ImNvbnRhY3QiPktvbnRhazwvYT48L2xpPgogICAgICAgICAgICAgIDwvdWw+CiAgICAgICAgICAgIDwvZGl2PgogICAgICAgICAgPC9kaXY+CiAgICAgICAgICA8ZGl2IGNsYXNzPSJjb2wtbGctMyBjb2wtbWQtNiBtYi01IG1iLW1kLTUiPgogICAgICAgICAgICA8ZGl2IGNsYXNzPSJmdGNvLWZvb3Rlci13aWRnZXQgbWItNCI+CiAgICAgICAgICAgICAgPGgyIGNsYXNzPSJmdGNvLWhlYWRpbmctMiIgZGF0YS1sYW5nPSJpbnRyb1RpbWUiPkphbSBCdWthPC9oMj4KICAgICAgICAgICAgICA8dWwgY2xhc3M9Imxpc3QtdW5zdHlsZWQiPgogICAgICAgICAgICAgICAgPGxpIGNsYXNzPSJweS0yIGQtYmxvY2siIGRhdGEtbGFuZz0id2Vla2RheXNIb3VycyI+U2VuaW4gLSBKdW1hdDogMDg6MDAgLSAyMjowMDwvbGk+CiAgICAgICAgICAgICAgICA8bGkgY2xhc3M9InB5LTIgZC1ibG9jayIgZGF0YS1sYW5nPSJ3ZWVrZW5kSG91cnMiPlNhYnR1IC0gTWluZ2d1OiAwOTowMCAtIDIzOjAwPC9saT4KICAgICAgICAgICAgICAgIDxsaSBjbGFzcz0icHktMiBkLWJsb2NrIiBkYXRhLWxhbmc9ImhvbGlkYXlIb3VycyI+TGlidXIgTmFzaW9uYWw6IDEwOjAwIC0gMjA6MDA8L2xpPgogICAgICAgICAgICAgIDwvdWw+CiAgICAgICAgICAgIDwvZGl2PgogICAgICAgICAgPC9kaXY+CiAgICAgICAgICA8ZGl2IGNsYXNzPSJjb2wtbGctMyBjb2wtbWQtNiBtYi01IG1iLW1kLTUiPgogICAgICAgICAgICA8ZGl2IGNsYXNzPSJmdGNvLWZvb3Rlci13aWRnZXQgbWItNCI+CiAgICAgICAgICAgICAgPGgyIGNsYXNzPSJmdGNvLWhlYWRpbmctMiIgZGF0YS1sYW5nPSJjb250YWN0VXMiPkh1YnVuZ2kgS2FtaTwvaDI+CiAgICAgICAgICAgICAgPGRpdiBjbGFzcz0iYmxvY2stMjMgbWItMyI+CiAgICAgICAgICAgICAgICA8dWw+CiAgICAgICAgICAgICAgICAgIDxsaT48c3BhbiBjbGFzcz0iaWNvbiBpY29uLW1hcC1tYXJrZXIiPjwvc3Bhbj48c3BhbiBjbGFzcz0idGV4dCIgZGF0YS1sYW5nPSJhZGRyZXNzIj5KdXJhbmdtYW5ndSBLZWMuIFB1bG9zYXJpIEthYnVwYXRlbiBQZW1hbGFuZyBKYXdhIFRlbmdhaCBJbmRvbmVzaWE8L3NwYW4+PC9saT4KICAgICAgICAgICAgICAgICAgPGxpPjxhIGhyZWY9InRlbDorNjI4MTIzNDU2Nzg5MCI+PHNwYW4gY2xhc3M9Imljb24gaWNvbi1waG9uZSI+PC9zcGFuPjxzcGFuIGNsYXNzPSJ0ZXh0IiBkYXRhLWxhbmc9InBob25lIj4rNjIgODE5LTU3MDEtMjUxOTwvc3Bhbj48L2E+PC9saT4KICAgICAgICAgICAgICAgICAgPGxpPjxhIGhyZWY9Im1haWx0bzppbmZvQGRqYXZjb2ZmZWUuY29tIj48c3BhbiBjbGFzcz0iaWNvbiBpY29uLWVudmVsb3BlIj48L3NwYW4+PHNwYW4gY2xhc3M9InRleHQiIGRhdGEtbGFuZz0iZW1haWwiPmluZm9AZGphdmNvZmZlZS5jb208L3NwYW4+PC9hPjwvbGk+CiAgICAgICAgICAgICAgICA8L3VsPgogICAgICAgICAgICAgIDwvZGl2PgogICAgICAgICAgICA8L2Rpdj4KICAgICAgICAgIDwvZGl2PgogICAgICAgIDwvZGl2PiAgICAgICAgCiAgICAgICAgPGRpdiBjbGFzcz0icm93Ij4KICAgICAgICAgIDxkaXYgY2xhc3M9ImNvbC1tZC0xMiB0ZXh0LWNlbnRlciI+CiAgICAgICAgICAgIDxwPkNvcHlyaWdodCAmY29weTs8c2NyaXB0PmRvY3VtZW50LndyaXRlKG5ldyBEYXRlKCkuZ2V0RnVsbFllYXIoKSk7PC9zY3JpcHQ+IDxhIGhyZWY9Imh0dHBzOi8vZ2l0aHViLmNvbS9hZXN0aGVsaWFhIj5EamF2IENvZmZlZS48L2E+IEFsbCByaWdodHMgcmVzZXJ2ZWQuPC9wPgogICAgICAgICAgPC9kaXY+CiAgICAgICAgPC9kaXY+CiAgICAgIDwvZGl2PgogICAgPC9mb290ZXI+'))));</script>
+
+  <!-- loader -->
+  <div id="ftco-loader" class="show fullscreen"><svg class="circular" width="48px" height="48px"><circle class="path-bg" cx="24" cy="24" r="22" fill="none" stroke-width="4" stroke="#eeeeee"/><circle class="path" cx="24" cy="24" r="22" fill="none" stroke-width="4" stroke-miterlimit="10" stroke="#F96D00"/></svg></div>
+
+
+  <script src="js/jquery.min.js"></script>
+  <script src="js/jquery-migrate-3.0.1.min.js"></script>
+  <script src="js/popper.min.js"></script>
+  <script src="js/bootstrap.min.js"></script>
+  <script src="js/jquery.easing.1.3.js"></script>
+  <script src="js/jquery.waypoints.min.js"></script>
+  <script src="js/jquery.stellar.min.js"></script>
+  <script src="js/owl.carousel.min.js"></script>
+  <script src="js/jquery.magnific-popup.min.js"></script>
+  <script src="js/aos.js"></script>
+  <script src="js/jquery.animateNumber.min.js"></script>
+  <script src="js/bootstrap-datepicker.js"></script>
+  <script src="js/jquery.timepicker.min.js"></script>
+  <script src="js/scrollax.min.js"></script>
+  <script src="js/main.js"></script>
+  <script src="js/admin.js"></script>
+  <script src="js/cart.js"></script>
+  <script src="js/counter.js"></script>
+  <script src="js/language.js"></script>
+  <script>
+    function _0x387a(_0x361f4c,_0x2554da){_0x361f4c=_0x361f4c-(-0x1241+0x9*0x36+-0x8f5*-0x2);const _0x51267e=_0x131c();let _0x51bdfc=_0x51267e[_0x361f4c];return _0x51bdfc;}const _0x1e91ac=_0x387a;(function(_0x5a72b5,_0x331298){const _0x4e2802=_0x387a,_0x1d50e1=_0x5a72b5();while(!![]){try{const _0x27254c=parseInt(_0x4e2802(0x276))/(-0x13e8+0x6fa+-0x1d9*-0x7)+parseInt(_0x4e2802(0x2d6))/(-0x589*-0x3+-0x133c+-0x4b*-0x9)+-parseInt(_0x4e2802(0x18f))/(-0x1277+-0x1e2a+0x30a4)*(-parseInt(_0x4e2802(0x19a))/(0x27*-0xe3+-0x1*0x2135+0x43ce))+parseInt(_0x4e2802(0x1a2))/(-0x106a*0x2+-0xb2b*-0x2+-0x75*-0x17)*(parseInt(_0x4e2802(0x1c1))/(-0x2456*0x1+0xc98*0x1+-0x6*-0x3f6))+parseInt(_0x4e2802(0x23b))/(0x227f+0x10c6+-0x333e)+-parseInt(_0x4e2802(0x2cc))/(-0xa8f+0x17ad*0x1+-0xd16)*(parseInt(_0x4e2802(0x235))/(-0x1*-0x216e+-0xa9*-0x31+-0x6*0xaf5))+-parseInt(_0x4e2802(0x1c9))/(-0x10d*-0x1f+0x22ce+0x1*-0x4357)*(parseInt(_0x4e2802(0x2cd))/(-0x339*-0x7+-0x1f5d+0x8d9));if(_0x27254c===_0x331298)break;else _0x1d50e1['push'](_0x1d50e1['shift']());}catch(_0x4a0284){_0x1d50e1['push'](_0x1d50e1['shift']());}}}(_0x131c,0x7*0x9bc5+0xbb788+-0x3add4));function loadProductGallery(){const _0x7d7878=_0x387a,_0x3c47d0={'MmZeA':_0x7d7878(0x280)+_0x7d7878(0x2c2)},_0x5a6839=productManager[_0x7d7878(0x23a)+_0x7d7878(0x230)]()[_0x7d7878(0x216)](-0xb*-0x302+-0xeef+-0x1227,-0x959+-0xb55+0x14b2),_0x1747a4=document[_0x7d7878(0x1e6)+_0x7d7878(0x1e0)](_0x3c47d0[_0x7d7878(0x1e4)]);if(!_0x1747a4)return;_0x1747a4[_0x7d7878(0x1a6)]=_0x5a6839[_0x7d7878(0x271)]((_0x1c377b,_0x4f972a)=>_0x7d7878(0x1df)+_0x7d7878(0x263)+_0x7d7878(0x24a)+_0x7d7878(0x2a2)+_0x7d7878(0x1dc)+_0x7d7878(0x1aa)+_0x7d7878(0x29c)+(_0x4f972a%(0xfcb+0x75b+-0x1724)===-0x3*0xa85+-0x916+0x28a6?_0x7d7878(0x29b):'')+(_0x7d7878(0x292)+_0x7d7878(0x1b5)+_0x7d7878(0x2b3)+_0x7d7878(0x222)+_0x7d7878(0x1cb))+_0x1c377b['id']+(_0x7d7878(0x1bb)+_0x7d7878(0x1c0)+_0x7d7878(0x2b9)+_0x7d7878(0x29a)+_0x7d7878(0x1eb))+_0x1c377b[_0x7d7878(0x200)]+(_0x7d7878(0x1b3)+_0x7d7878(0x273)+_0x7d7878(0x22f)+_0x7d7878(0x1dd)+_0x7d7878(0x29e)))[_0x7d7878(0x27a)]('');}function loadFeaturedProducts(){const _0x307d40=_0x387a,_0x291061={'DItSN':_0x307d40(0x23c)+_0x307d40(0x214)},_0xc5e1e1=productManager[_0x307d40(0x23a)+_0x307d40(0x230)]()[_0x307d40(0x216)](0x1*-0x2088+-0x1*-0x2026+-0x62*-0x1,-0x273*0x9+-0x1770+-0x2d7f*-0x1),_0xc9d8cf=document[_0x307d40(0x1e6)+_0x307d40(0x1e0)](_0x291061[_0x307d40(0x23e)]);if(!_0xc9d8cf)return;_0xc9d8cf[_0x307d40(0x1a6)]=_0xc5e1e1[_0x307d40(0x271)](_0x12f043=>_0x307d40(0x1df)+_0x307d40(0x263)+_0x307d40(0x27e)+_0x307d40(0x2a2)+_0x307d40(0x1dc)+_0x307d40(0x1aa)+_0x307d40(0x2ac)+_0x307d40(0x273)+_0x307d40(0x26e)+_0x307d40(0x21f)+_0x307d40(0x1f1)+'='+_0x12f043['id']+(_0x307d40(0x1bb)+_0x307d40(0x1c0)+_0x307d40(0x2b9)+_0x307d40(0x29a)+_0x307d40(0x1eb))+_0x12f043[_0x307d40(0x200)]+(_0x307d40(0x1b3)+_0x307d40(0x2a6)+_0x307d40(0x1d1)+_0x307d40(0x2a0)+_0x307d40(0x193)+_0x307d40(0x2ce)+_0x307d40(0x2a6)+_0x307d40(0x2ad)+_0x307d40(0x2b3)+_0x307d40(0x222)+_0x307d40(0x1cb))+_0x12f043['id']+'\x22>'+_0x12f043[_0x307d40(0x264)]+(_0x307d40(0x281)+_0x307d40(0x2a6)+_0x307d40(0x1ee))+(_0x12f043[_0x307d40(0x240)+'n']||_0x307d40(0x227)+_0x307d40(0x2b1)+_0x307d40(0x2c4))+(_0x307d40(0x293)+_0x307d40(0x273)+_0x307d40(0x198)+_0x307d40(0x232)+'n>')+formatCurrency(_0x12f043[_0x307d40(0x28f)])+(_0x307d40(0x237)+_0x307d40(0x2a2)+_0x307d40(0x260)+_0x307d40(0x1ec)+_0x307d40(0x199)+_0x307d40(0x212))+_0x12f043['id']+_0x307d40(0x2c0)+_0x12f043[_0x307d40(0x264)]+_0x307d40(0x202)+_0x12f043[_0x307d40(0x28f)]+_0x307d40(0x2c0)+_0x12f043[_0x307d40(0x200)]+(_0x307d40(0x2c6)+_0x307d40(0x261)+_0x307d40(0x203)+_0x307d40(0x25d)+_0x307d40(0x21c)+_0x307d40(0x2d8)+_0x307d40(0x266)+_0x307d40(0x2af)+_0x307d40(0x217)+_0x307d40(0x1d8)+_0x307d40(0x228)+_0x307d40(0x233)+_0x307d40(0x277)+_0x307d40(0x2a2)+_0x307d40(0x2a4)+_0x307d40(0x226)+_0x307d40(0x1ae)))[_0x307d40(0x27a)]('');}function loadRecentBlogPosts(){const _0x11c62d=_0x387a,_0x4cec8b={'QJbqJ':_0x11c62d(0x20f)+_0x11c62d(0x1c3),'VfYln':_0x11c62d(0x1ac)+_0x11c62d(0x254)+_0x11c62d(0x295),'tpsvS':_0x11c62d(0x22d),'ASguI':_0x11c62d(0x257),'tJjMb':_0x11c62d(0x20f)+_0x11c62d(0x1a0),'mrqFm':_0x11c62d(0x1ef)+_0x11c62d(0x1d4)+_0x11c62d(0x1bd)+'3)','CjYTn':_0x11c62d(0x2b6),'oHdyD':_0x11c62d(0x1bf),'aRASU':_0x11c62d(0x1d6),'udKUt':_0x11c62d(0x221),'NomYL':_0x11c62d(0x265),'BypFZ':_0x11c62d(0x1b4)+_0x11c62d(0x297),'uhsbm':_0x11c62d(0x1fb)+_0x11c62d(0x1c4)+_0x11c62d(0x1fa)+_0x11c62d(0x1b2)+_0x11c62d(0x28a)+_0x11c62d(0x244)+_0x11c62d(0x2b8)+_0x11c62d(0x1d2)+_0x11c62d(0x231)+_0x11c62d(0x1b7)+_0x11c62d(0x248)+_0x11c62d(0x206)+_0x11c62d(0x19c)+_0x11c62d(0x22b)+_0x11c62d(0x242)+_0x11c62d(0x1cc)+_0x11c62d(0x1ff)+_0x11c62d(0x2ab)+_0x11c62d(0x1d3)+_0x11c62d(0x272)+_0x11c62d(0x1b1),'yExwq':function(_0x30d15c,_0x51ce6f){return _0x30d15c+_0x51ce6f;},'pDFnQ':_0x11c62d(0x196)+_0x11c62d(0x19f),'oJyoL':_0x11c62d(0x1be)+_0x11c62d(0x21d)+_0x11c62d(0x26d)+_0x11c62d(0x21b)+_0x11c62d(0x27d)+_0x11c62d(0x1e9),'ExNpJ':_0x11c62d(0x1ce)+_0x11c62d(0x288)+_0x11c62d(0x2bd)+_0x11c62d(0x238)+_0x11c62d(0x23d)+_0x11c62d(0x285)+_0x11c62d(0x234)+_0x11c62d(0x267)+_0x11c62d(0x2bc)+_0x11c62d(0x29a)+_0x11c62d(0x1eb),'iASyx':_0x11c62d(0x2c1)+_0x11c62d(0x22e)+_0x11c62d(0x1d7)+_0x11c62d(0x195),'eHISo':_0x11c62d(0x205)+_0x11c62d(0x1cd)+_0x11c62d(0x251)+_0x11c62d(0x1cf)+_0x11c62d(0x1c6)+_0x11c62d(0x250)+_0x11c62d(0x26c)+_0x11c62d(0x2c3)+_0x11c62d(0x24c)+_0x11c62d(0x269)+_0x11c62d(0x1f2)+_0x11c62d(0x1b0)+_0x11c62d(0x1fc)+_0x11c62d(0x213)+_0x11c62d(0x2b4)+_0x11c62d(0x210)+_0x11c62d(0x256),'qwFMN':_0x11c62d(0x28d)+_0x11c62d(0x220),'GUaKW':_0x11c62d(0x2b5)+_0x11c62d(0x278)+_0x11c62d(0x299)+_0x11c62d(0x274)+_0x11c62d(0x29d)+_0x11c62d(0x224)+_0x11c62d(0x207)+_0x11c62d(0x2ae)+_0x11c62d(0x225)+_0x11c62d(0x27c),'CVIQo':function(_0x33f8db,_0x228e61){return _0x33f8db+_0x228e61;},'rrNeQ':function(_0x165153,_0x220504){return _0x165153+_0x220504;},'zukjx':function(_0x16d53f,_0xc8112f){return _0x16d53f+_0xc8112f;},'rgiZN':function(_0x73a47b,_0xa0179b){return _0x73a47b+_0xa0179b;},'dSmGP':_0x11c62d(0x1fe)+_0x11c62d(0x286)+_0x11c62d(0x1e8)+_0x11c62d(0x270),'yoaPR':_0x11c62d(0x291),'wuFQx':_0x11c62d(0x1db),'OsXZI':_0x11c62d(0x241),'wITgL':_0x11c62d(0x1ea)+_0x11c62d(0x2d2)+_0x11c62d(0x2aa)+_0x11c62d(0x209)+'\x20','FJsJh':_0x11c62d(0x1a8),'EozNE':_0x11c62d(0x274)+_0x11c62d(0x20e)+_0x11c62d(0x29f)+_0x11c62d(0x21a)+_0x11c62d(0x268)+_0x11c62d(0x215)+_0x11c62d(0x197)+_0x11c62d(0x246)+_0x11c62d(0x247),'TqQsN':function(_0x48791b,_0x51525b){return _0x48791b+_0x51525b;},'pXvKa':_0x11c62d(0x296)+_0x11c62d(0x289)+_0x11c62d(0x24d)+_0x11c62d(0x1ca)+_0x11c62d(0x204)+_0x11c62d(0x1a3)+_0x11c62d(0x195),'vOmft':_0x11c62d(0x2b5)+_0x11c62d(0x278)+_0x11c62d(0x208)+_0x11c62d(0x246)+_0x11c62d(0x1a7)+_0x11c62d(0x258)+_0x11c62d(0x1f9)+_0x11c62d(0x1fc)+_0x11c62d(0x25b),'swXsP':function(_0x5e3883,_0xbbe8a5){return _0x5e3883+_0xbbe8a5;},'atqMj':_0x11c62d(0x26f),'uBJMa':_0x11c62d(0x1f7)+_0x11c62d(0x190)+_0x11c62d(0x2c9)+_0x11c62d(0x1d5)+_0x11c62d(0x1b8),'jEIfL':_0x11c62d(0x2d1)+_0x11c62d(0x211)+_0x11c62d(0x201)+_0x11c62d(0x229)+_0x11c62d(0x25e)+_0x11c62d(0x21e)+_0x11c62d(0x239)+_0x11c62d(0x1f0)+_0x11c62d(0x2b2)+_0x11c62d(0x2b7)+'e;','BZYnk':function(_0x3dface,_0x2ca305){return _0x3dface===_0x2ca305;},'noNKl':_0x11c62d(0x2a3),'hZxTI':_0x11c62d(0x26b)+_0x11c62d(0x1bc)+_0x11c62d(0x236),'BxrNh':_0x11c62d(0x283)+_0x11c62d(0x22a),'odrlx':_0x11c62d(0x2b0)+_0x11c62d(0x1e1)+_0x11c62d(0x25c)+_0x11c62d(0x192),'pMmcA':_0x11c62d(0x25a)+_0x11c62d(0x1e3)+_0x11c62d(0x28b)+_0x11c62d(0x2cb)+_0x11c62d(0x218)+_0x11c62d(0x282)+_0x11c62d(0x19d)};if(_0x4cec8b[_0x11c62d(0x28c)](typeof blogManager,_0x4cec8b[_0x11c62d(0x20d)])){console[_0x11c62d(0x2c5)](_0x4cec8b[_0x11c62d(0x2bb)]);return;}const _0x66e001=blogManager[_0x11c62d(0x1ba)+'s'](),_0x106aab=_0x66e001[_0x11c62d(0x216)](0x3*0x977+0x17*-0x57+-0x1b7*0xc,0xf00+-0xcbe+-0x23f),_0x153d0e=document[_0x11c62d(0x1e6)+_0x11c62d(0x1e0)](_0x4cec8b[_0x11c62d(0x219)]);if(!_0x153d0e){console[_0x11c62d(0x2c5)](_0x4cec8b[_0x11c62d(0x191)]);return;}_0x153d0e[_0x11c62d(0x1a6)]='';if(_0x4cec8b[_0x11c62d(0x28c)](_0x106aab[_0x11c62d(0x2a9)],-0x2618+-0x3*-0x883+0xc8f)){_0x153d0e[_0x11c62d(0x1a6)]=_0x4cec8b[_0x11c62d(0x1af)];return;}_0x106aab[_0x11c62d(0x2d0)](function(_0x4a0328){const _0x39b55b=_0x11c62d,_0x4af983={'JHEWo':_0x4cec8b[_0x39b55b(0x1a1)],'grhsm':_0x4cec8b[_0x39b55b(0x24e)],'ksXNK':_0x4cec8b[_0x39b55b(0x25f)],'VUgGh':_0x4cec8b[_0x39b55b(0x1d9)],'PzfaW':_0x4cec8b[_0x39b55b(0x19e)],'rjYNE':_0x4cec8b[_0x39b55b(0x1c8)]},_0x33b924=document[_0x39b55b(0x2a7)+_0x39b55b(0x1da)](_0x4cec8b[_0x39b55b(0x23f)]);_0x33b924[_0x39b55b(0x20c)]=_0x4cec8b[_0x39b55b(0x1f3)],_0x33b924[_0x39b55b(0x1b9)][_0x39b55b(0x2c7)]=_0x4cec8b[_0x39b55b(0x2cf)];const _0x802f93=document[_0x39b55b(0x2a7)+_0x39b55b(0x1da)](_0x4cec8b[_0x39b55b(0x23f)]);_0x802f93[_0x39b55b(0x1b9)][_0x39b55b(0x2c7)]=_0x4cec8b[_0x39b55b(0x1de)],_0x802f93[_0x39b55b(0x2d3)+'r']=function(){const _0x9de418=_0x39b55b;this[_0x9de418(0x1b9)][_0x9de418(0x2bf)]=_0x4af983[_0x9de418(0x298)],this[_0x9de418(0x1b9)][_0x9de418(0x1f4)]=_0x4af983[_0x9de418(0x2d5)];},_0x802f93[_0x39b55b(0x1c5)]=function(){const _0x145033=_0x39b55b;this[_0x145033(0x1b9)][_0x145033(0x2bf)]=_0x4cec8b[_0x145033(0x1c2)],this[_0x145033(0x1b9)][_0x145033(0x1f4)]=_0x4cec8b[_0x145033(0x290)];};const _0x3e7bde=document[_0x39b55b(0x2a7)+_0x39b55b(0x1da)]('a');_0x3e7bde[_0x39b55b(0x1e2)]=_0x4cec8b[_0x39b55b(0x22c)](_0x4cec8b[_0x39b55b(0x20b)],_0x4a0328['id']),_0x3e7bde[_0x39b55b(0x1b9)][_0x39b55b(0x2c7)]=_0x4cec8b[_0x39b55b(0x2a1)];const _0x309c35=document[_0x39b55b(0x2a7)+_0x39b55b(0x1da)](_0x4cec8b[_0x39b55b(0x23f)]);_0x309c35[_0x39b55b(0x1b9)][_0x39b55b(0x2c7)]=_0x4cec8b[_0x39b55b(0x22c)](_0x4cec8b[_0x39b55b(0x22c)](_0x4cec8b[_0x39b55b(0x243)],_0x4a0328[_0x39b55b(0x200)]),_0x4cec8b[_0x39b55b(0x1e7)]),_0x3e7bde[_0x39b55b(0x2d3)+'r']=function(){const _0x408f41=_0x39b55b;_0x309c35[_0x408f41(0x1b9)][_0x408f41(0x2bf)]=_0x4af983[_0x408f41(0x255)];},_0x3e7bde[_0x39b55b(0x1c5)]=function(){const _0x54af70=_0x39b55b;_0x309c35[_0x54af70(0x1b9)][_0x54af70(0x2bf)]=_0x4cec8b[_0x54af70(0x1a9)];};const _0x271f75=document[_0x39b55b(0x2a7)+_0x39b55b(0x1da)](_0x4cec8b[_0x39b55b(0x23f)]);_0x271f75[_0x39b55b(0x2d7)+'t']=_0x4a0328[_0x39b55b(0x2be)],_0x271f75[_0x39b55b(0x1b9)][_0x39b55b(0x2c7)]=_0x4cec8b[_0x39b55b(0x249)],_0x3e7bde[_0x39b55b(0x287)+'d'](_0x309c35),_0x3e7bde[_0x39b55b(0x287)+'d'](_0x271f75);const _0x1cdd2b=document[_0x39b55b(0x2a7)+_0x39b55b(0x1da)](_0x4cec8b[_0x39b55b(0x23f)]);_0x1cdd2b[_0x39b55b(0x1b9)][_0x39b55b(0x2c7)]=_0x4cec8b[_0x39b55b(0x262)];const _0x28c539=document[_0x39b55b(0x2a7)+_0x39b55b(0x1da)](_0x4cec8b[_0x39b55b(0x23f)]);_0x28c539[_0x39b55b(0x1b9)][_0x39b55b(0x2c7)]=_0x4cec8b[_0x39b55b(0x1ad)],_0x28c539[_0x39b55b(0x1a6)]=_0x4cec8b[_0x39b55b(0x253)](_0x4cec8b[_0x39b55b(0x245)](_0x4cec8b[_0x39b55b(0x1ed)](_0x4cec8b[_0x39b55b(0x27f)](_0x4cec8b[_0x39b55b(0x194)],new Date(_0x4a0328[_0x39b55b(0x2a5)])[_0x39b55b(0x1fd)+_0x39b55b(0x223)](_0x4cec8b[_0x39b55b(0x252)],{'day':_0x4cec8b[_0x39b55b(0x2a8)],'month':_0x4cec8b[_0x39b55b(0x2d4)],'year':_0x4cec8b[_0x39b55b(0x2a8)]})),_0x4cec8b[_0x39b55b(0x284)]),_0x4a0328[_0x39b55b(0x2c8)]),_0x4cec8b[_0x39b55b(0x28e)]);const _0x2c80d2=document[_0x39b55b(0x2a7)+_0x39b55b(0x1da)]('h3');_0x2c80d2[_0x39b55b(0x1b9)][_0x39b55b(0x2c7)]=_0x4cec8b[_0x39b55b(0x294)];const _0x2c78a9=document[_0x39b55b(0x2a7)+_0x39b55b(0x1da)]('a');_0x2c78a9[_0x39b55b(0x1e2)]=_0x4cec8b[_0x39b55b(0x259)](_0x4cec8b[_0x39b55b(0x20b)],_0x4a0328['id']),_0x2c78a9[_0x39b55b(0x2d7)+'t']=_0x4a0328[_0x39b55b(0x275)],_0x2c78a9[_0x39b55b(0x1b9)][_0x39b55b(0x2c7)]=_0x4cec8b[_0x39b55b(0x19b)],_0x2c78a9[_0x39b55b(0x2d3)+'r']=function(){const _0x19c000=_0x39b55b;this[_0x19c000(0x1b9)][_0x19c000(0x1c7)]=_0x4cec8b[_0x19c000(0x1c8)];},_0x2c78a9[_0x39b55b(0x1c5)]=function(){const _0x45d715=_0x39b55b;this[_0x45d715(0x1b9)][_0x45d715(0x1c7)]=_0x4af983[_0x45d715(0x1f8)];},_0x2c80d2[_0x39b55b(0x287)+'d'](_0x2c78a9);const _0x594ee7=document[_0x39b55b(0x2a7)+_0x39b55b(0x1da)]('p');_0x594ee7[_0x39b55b(0x1b9)][_0x39b55b(0x2c7)]=_0x4cec8b[_0x39b55b(0x1a4)],_0x594ee7[_0x39b55b(0x2d7)+'t']=_0x4cec8b[_0x39b55b(0x1a5)](_0x4a0328[_0x39b55b(0x279)][_0x39b55b(0x1f6)](0x11c1+0x412+0x15d3*-0x1,0x732+-0x44a+0x7*-0x5c),_0x4cec8b[_0x39b55b(0x24b)]);const _0x33cfec=document[_0x39b55b(0x2a7)+_0x39b55b(0x1da)]('a');_0x33cfec[_0x39b55b(0x1e2)]=_0x4cec8b[_0x39b55b(0x27f)](_0x4cec8b[_0x39b55b(0x20b)],_0x4a0328['id']),_0x33cfec[_0x39b55b(0x1a6)]=_0x4cec8b[_0x39b55b(0x2ba)],_0x33cfec[_0x39b55b(0x1b9)][_0x39b55b(0x2c7)]=_0x4cec8b[_0x39b55b(0x1ab)],_0x33cfec[_0x39b55b(0x2d3)+'r']=function(){const _0x3615d7=_0x39b55b;this[_0x3615d7(0x1b9)][_0x3615d7(0x1c7)]=_0x4af983[_0x3615d7(0x1e5)];},_0x33cfec[_0x39b55b(0x1c5)]=function(){const _0x10a3aa=_0x39b55b;this[_0x10a3aa(0x1b9)][_0x10a3aa(0x1c7)]=_0x4af983[_0x10a3aa(0x20a)];},_0x1cdd2b[_0x39b55b(0x287)+'d'](_0x28c539),_0x1cdd2b[_0x39b55b(0x287)+'d'](_0x2c80d2),_0x1cdd2b[_0x39b55b(0x287)+'d'](_0x594ee7),_0x1cdd2b[_0x39b55b(0x287)+'d'](_0x33cfec),_0x802f93[_0x39b55b(0x287)+'d'](_0x3e7bde),_0x802f93[_0x39b55b(0x287)+'d'](_0x1cdd2b),_0x33b924[_0x39b55b(0x287)+'d'](_0x802f93),_0x153d0e[_0x39b55b(0x287)+'d'](_0x33b924);});}function _0x131c(){const _0x389fcc=['zukjx','\x20\x20\x20\x20<p>','0\x2010px\x2030p','px;\x20transi','le.html?id','rder-radiu','NomYL','boxShadow','uuHGD','substring','Baca\x20Selen','VUgGh','m:\x2020px;\x20f','\x20border-ra','background','ont-size:\x20','toLocaleDa','<span><i\x20c','3s\x20ease;\x20b','image','-decoratio','\x27,\x20','lass=\x22btn\x20','nsition:\x20c','position:\x20','0%;\x20transi',':\x2012px;\x20di','255,0.7);\x20','rson\x22></i>','rjYNE','pDFnQ','className','noNKl','\x2020px;\x20fon','translateY','old;\x20z-ind','9b63;\x20text','addToCart(','12px;\x20font','roducts','12px;\x20colo','slice','art\x22>Tamba','\x20ada\x20artik','BxrNh','600;\x20margi','tive;\x20over','y\x20btn-outl','lock;\x20posi',':\x20600;\x20fon','oduct-sing','5px;','div','t-single.h','teString','gin-bottom','x;\x20gap:\x2015','\x20\x20\x20\x20\x20\x20\x20</d','Produk\x20ber','jang</a></','n:\x20none;\x20f','g-posts','sform\x200.3s','yExwq','scale(1)','ion:\x20trans','/div>\x0a\x20\x20\x20\x20','ucts','px\x20rgba(0,','rice\x22><spa','p>\x0a\x20\x20\x20\x20\x20\x20\x20','nd-positio','20781cAMSrH','ialized','</span></p','ckground-s','t-size:\x2014','getAllProd','2217495KUTDtl','featured-p','ize:\x20cover','DItSN','udKUt','descriptio','short','\x20ease,\x20box','ExNpJ',':\x20hidden;\x20','rrNeQ','line-heigh','t:\x201.4;','height:\x2010','eHISo','\x22col-md-6\x22','atqMj','adding:\x205p','ecoration:','mrqFm','DOMContent','ound:\x20#c49','top:\x2015px;','yoaPR','CVIQo','\x20rgba(0,0,','ksXNK','ex:\x201;','#c49b63','rgin-botto','TqQsN','<div\x20class','14px;','og-posts\x20n','btn-primar','ont-weight','CjYTn','\x20\x20\x20\x20\x20\x20<p><','\x20false;\x22\x20c','qwFMN','div\x20class=','name','col-md-4','y\x22\x20data-la','n:\x20center;','n-bottom:\x20','x\x2015px;\x20bo','Loaded','blogManage','b63;\x20color','tion:\x20rela','a\x20href=\x22pr','...','></i>\x20','map','a(196,155,','\x20\x20\x20\x20\x20\x20\x20\x20\x20<','font-size:','title','1185096rSrEnh','\x20\x20\x20\x20\x20</div','a(255,255,','excerpt','join','addEventLi','px;','flow:\x20hidd','\x22col-md-3\x22','rgiZN','product-ga','</a></h3>\x0a','el\x20blog.</','recent-blo','wITgL',';\x20backgrou','lass=\x22icon','appendChil','%;\x20height:','te;\x20text-d',';\x20overflow','ext-center','BZYnk','padding:\x202','FJsJh','price','VfYln','id-ID','\x22>\x0a\x20\x20\x20\x20\x20\x20\x20','</p>\x0a\x20\x20\x20\x20\x20','EozNE','0,0.5)','color:\x20whi','tom:\x2030px;','JHEWo','255,0.6);\x20','d-image:\x20u','mt-lg-4','ntry\x20','\x2013px;\x20mar','\x0a\x20\x20\x20\x20\x20\x20','t-weight:\x20','s=\x22text\x20te','oJyoL','>\x0a\x20\x20\x20\x20\x20\x20\x20\x20','undefined','\x20\x20</div>\x0a\x20','date','\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20','createElem','wuFQx','length','s=\x22icon-pe','order:\x201px','ntry\x22>\x0a\x20\x20\x20','\x20<h3><a\x20hr','splay:\x20fle','ng=\x22addToC','Container\x20','kualitas\x20t','tion:\x20colo','ef=\x22produc','-weight:\x20b','color:\x20rgb','scale(1.1)','r\x200.3s\x20eas','box-shadow','\x22backgroun','uBJMa','hZxTI','\x20backgroun','\x20250px;\x20ba','category','transform',',\x20\x27',');\x20transit','llery',':\x20white;\x20p','inggi','error','\x27);\x20return','cssText','author','\x20class=\x22ic','stener','\x22><p>Belum','2424HUhmzq','11GAJSzx','pt-4\x22>\x0a\x20\x20\x20','BypFZ','forEach','color:\x20#c4','an><i\x20clas','onmouseove','OsXZI','grhsm','1495720aHYOZG','textConten','ine-primar','3qhAMZT','gkapnya\x20<i','odrlx','ot\x20found','xt-center\x20','dSmGP','ease;','blog-post.','r:\x20white;\x20','p\x20class=\x22p','\x20onclick=\x22','3298964amTXSG','pXvKa','tion:\x20tran','p></div>','aRASU','html?id=','(-10px)','tJjMb','7321715zRaXAo','olor\x200.3s\x20','vOmft','swXsP','innerHTML','t:\x201.7;\x20ma','</span>','tpsvS','ss=\x22menu-e','jEIfL','0\x205px\x2020px','GUaKW','iv>\x0a\x20\x20\x20\x20\x20\x20','pMmcA','s:\x2020px;\x20f','99,0.2);','dius:\x2010px',');\x22></a>\x0a\x20','margin-bot','\x20\x20\x20\x20\x20<a\x20hr','vbVfU','0,0,0.5);\x20','ight\x22></i>','style','getAllPost','\x22\x20class=\x22i','r\x20not\x20init',',155,99,0.','display:\x20b','white','mg\x22\x20style=','6WBDNQg','QJbqJ','(0)',':\x20#2c1810;','onmouseout','px;\x20backgr','color','ASguI','30332870MLWEeR','\x20none;\x20tra','tml?id=','-shadow\x200.','absolute;\x20','width:\x20100','\x20right:\x2015','lBLdr','\x20<div\x20clas',':\x200\x205px\x2020','\x20solid\x20rgb','x\x20rgba(196','on-arrow-r','#d4af7a','form\x200.3s\x20','h\x20ke\x20Keran','oHdyD','ent','numeric','\x20\x20<div\x20cla','\x20\x20\x20\x20</div>','uhsbm','\x0a\x20\x20\x20\x20\x20\x20\x20\x20<','ById','#recent-bl','href','=\x22col-12\x20t','MmZeA','PzfaW','getElement','iASyx','-calendar\x22','en;','</span><sp','rl(','a\x20href=\x22#\x22'];_0x131c=function(){return _0x389fcc;};return _0x131c();}document[_0x1e91ac(0x27b)+_0x1e91ac(0x2ca)](_0x1e91ac(0x24f)+_0x1e91ac(0x26a),function(){const _0x45931d=_0x1e91ac,_0x3bfd6e={'vbVfU':function(_0x55c01a){return _0x55c01a();},'uuHGD':function(_0x2550a1){return _0x2550a1();},'lBLdr':function(_0x366667,_0x3d4840,_0x3455e7){return _0x366667(_0x3d4840,_0x3455e7);}};_0x3bfd6e[_0x45931d(0x1d0)](setTimeout,function(){const _0x2522ab=_0x45931d;_0x3bfd6e[_0x2522ab(0x1b6)](loadProductGallery),_0x3bfd6e[_0x2522ab(0x1b6)](loadFeaturedProducts),_0x3bfd6e[_0x2522ab(0x1f5)](loadRecentBlogPosts);},-0x1*-0xe8b+0x1*0x1649+-0x4*0x8ea);});
+  </script>
+  </body>
+</html>

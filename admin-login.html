@@ -1,0 +1,291 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <title>Admin Login - Djav Coffee</title>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <link href="https://fonts.googleapis.com/css?family=Poppins:300,400,500,600,700" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css?family=Josefin+Sans:400,700" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css?family=Great+Vibes" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body {
+            font-family: 'Poppins', Arial, sans-serif;
+            background: #151111;
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            padding: 20px;
+        }
+        .login-wrapper {
+            display: flex;
+            max-width: 900px;
+            width: 100%;
+            background: white;
+            border-radius: 15px;
+            overflow: hidden;
+            box-shadow: 0 20px 60px rgba(0,0,0,0.5);
+        }
+        .login-left {
+            flex: 1;
+            padding: 30px;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+        }
+        .login-right {
+            flex: 1;
+            background: url('images/bg_1.jpg') center center;
+            background-size: cover;
+            position: relative;
+            min-height: 400px;
+        }
+        .login-right::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background: linear-gradient(135deg, rgba(196, 155, 99, 0.8), rgba(21, 17, 17, 0.8));
+        }
+        .login-right-content {
+            position: relative;
+            z-index: 1;
+            color: white;
+            padding: 40px 35px;
+            height: 100%;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+        }
+        .login-right-content h2 {
+            font-family: 'Josefin Sans', sans-serif;
+            font-size: 32px;
+            margin-bottom: 15px;
+        }
+        .login-right-content p {
+            font-size: 15px;
+            line-height: 1.6;
+            opacity: 0.9;
+        }
+        .brand {
+            margin-bottom: 20px;
+        }
+        .brand h1 {
+            font-family: 'Josefin Sans', sans-serif;
+            color: #151111;
+            font-size: 28px;
+            margin-bottom: 5px;
+        }
+        .brand h1 small {
+            font-family: 'Great Vibes', cursive;
+            color: #c49b63;
+            font-size: 22px;
+        }
+        .brand p {
+            color: #666;
+            font-size: 13px;
+            margin-top: 5px;
+        }
+        .login-header {
+            margin-bottom: 20px;
+        }
+        .login-header h2 {
+            color: #151111;
+            font-family: 'Josefin Sans', sans-serif;
+            font-size: 22px;
+            margin-bottom: 8px;
+        }
+        .login-header p {
+            color: #666;
+            font-size: 13px;
+        }
+        .form-group {
+            margin-bottom: 15px;
+            position: relative;
+        }
+        .form-group label {
+            display: block;
+            margin-bottom: 6px;
+            color: #151111;
+            font-weight: 500;
+            font-size: 13px;
+        }
+        .form-group i {
+            position: absolute;
+            left: 15px;
+            top: 38px;
+            color: #c49b63;
+            font-size: 14px;
+        }
+        .form-group input {
+            width: 100%;
+            padding: 12px 15px 12px 40px;
+            border: 2px solid #e0e0e0;
+            border-radius: 8px;
+            font-size: 14px;
+            transition: all 0.3s;
+            background: #f8f8f8;
+        }
+        .form-group input:focus {
+            outline: none;
+            border-color: #c49b63;
+            background: white;
+            box-shadow: 0 0 0 4px rgba(196, 155, 99, 0.1);
+        }
+        button {
+            width: 100%;
+            padding: 13px;
+            background: #c49b63;
+            color: white;
+            border: none;
+            border-radius: 8px;
+            font-size: 15px;
+            font-weight: 600;
+            cursor: pointer;
+            transition: all 0.3s;
+            font-family: 'Poppins', sans-serif;
+            margin-top: 5px;
+        }
+        button:hover {
+            background: #a67c4f;
+            transform: translateY(-2px);
+            box-shadow: 0 8px 20px rgba(196, 155, 99, 0.4);
+        }
+        button i {
+            margin-right: 8px;
+        }
+        .error {
+            color: #dc3545;
+            text-align: center;
+            margin-top: 15px;
+            display: none;
+            padding: 12px;
+            background: #f8d7da;
+            border-radius: 8px;
+            font-size: 14px;
+        }
+        .info {
+            margin-top: 15px;
+            padding: 12px;
+            background: #fff3cd;
+            border-radius: 8px;
+            border-left: 4px solid #c49b63;
+            font-size: 12px;
+        }
+        .info strong {
+            color: #c49b63;
+            display: block;
+            margin-bottom: 6px;
+        }
+        .info code {
+            background: rgba(196, 155, 99, 0.15);
+            padding: 2px 6px;
+            border-radius: 4px;
+            color: #151111;
+            font-weight: 500;
+        }
+        .back-link {
+            text-align: center;
+            margin-top: 15px;
+        }
+        .back-link a {
+            color: #c49b63;
+            text-decoration: none;
+            font-size: 13px;
+            transition: all 0.3s;
+            font-weight: 500;
+        }
+        .back-link a:hover {
+            color: #a67c4f;
+        }
+        .back-link i {
+            margin-right: 5px;
+        }
+        @media (max-width: 768px) {
+            .login-wrapper {
+                flex-direction: column;
+            }
+            .login-right {
+                min-height: 300px;
+                order: -1;
+            }
+            .login-left {
+                padding: 40px 30px;
+            }
+            .login-right-content {
+                padding: 40px 30px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="login-wrapper">
+        <div class="login-left">
+            <div class="brand">
+                <h1>Djav<small>Coffee</small></h1>
+                <p>Admin Management System</p>
+            </div>
+
+            <div class="login-header">
+                <h2>Welcome Back!</h2>
+                <p>Please login to your admin account</p>
+            </div>
+
+            <form id="login-form">
+                <div class="form-group">
+                    <label>Username</label>
+                    <i class="fas fa-user"></i>
+                    <input type="text" id="username" required placeholder="Enter your username">
+                </div>
+                <div class="form-group">
+                    <label>Password</label>
+                    <i class="fas fa-key"></i>
+                    <input type="password" id="password" required placeholder="Enter your password">
+                </div>
+                <button type="submit"><i class="fas fa-sign-in-alt"></i> Login to Dashboard</button>
+                <div class="error" id="error-msg">
+                    <i class="fas fa-exclamation-circle"></i> Username atau password salah!
+                </div>
+            </form>
+
+            <div class="info">
+                <strong><i class="fas fa-info-circle"></i> Demo Credentials</strong>
+                Username: <code>admin</code> | Password: <code>admin123</code>
+            </div>
+
+            <div class="back-link">
+                <a href="index.html"><i class="fas fa-arrow-left"></i> Back to Website</a>
+            </div>
+        </div>
+
+        <div class="login-right">
+            <div class="login-right-content">
+                <h2>Manage Your Coffee Shop</h2>
+                <p>Access your admin dashboard to manage products, blog posts, orders, and view analytics. Everything you need to run your coffee shop business efficiently.</p>
+            </div>
+        </div>
+    </div>
+
+    <script src="js/admin.js"></script>
+    <script>
+        document.getElementById('login-form').addEventListener('submit', function(e) {
+            e.preventDefault();
+            const username = document.getElementById('username').value;
+            const password = document.getElementById('password').value;
+            
+            if (adminSystem.login(username, password)) {
+                window.location.href = 'admin-dashboard.html';
+            } else {
+                document.getElementById('error-msg').style.display = 'block';
+                setTimeout(() => {
+                    document.getElementById('error-msg').style.display = 'none';
+                }, 3000);
+            }
+        });
+    </script>
+</body>
+</html>
